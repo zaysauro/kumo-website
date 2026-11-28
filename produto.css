@@ -1,0 +1,42 @@
+/* Kumo — páginas de projeto (agenda-cultural, wa-archive, pokedeck). Base em kumo.css. */
+
+.nav a[aria-current="page"]{color:var(--text-primary);background:var(--surface-sunken)}
+.container{width:min(100% - 2 * var(--gutter),var(--container));margin-inline:auto}
+
+.prod-hero{position:relative;padding-block:clamp(56px,8vw,104px) clamp(48px,6vw,80px)}
+.prod-hero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;background:linear-gradient(180deg,var(--surface-sunken),var(--surface-canvas) 85%)}
+.section-index{font:500 12px/1.4 var(--mono);letter-spacing:.04em;color:var(--brand-2);margin:0 0 18px}
+.prod-hero .display{font-size:clamp(38px,5.6vw,72px);letter-spacing:-.045em;line-height:1.02;max-width:16ch;margin:0}
+.prod-hero .display em{font-style:normal;color:var(--text-tertiary)}
+.prod-lead{max-width:62ch;margin:22px 0 0;color:var(--text-secondary);font-size:var(--t-lead);line-height:1.65}
+.prod-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+
+/* Botões antigos (.button) mapeados para o sistema Kumo, sem mudar o HTML. */
+.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:var(--r-md);border:1px solid transparent;font:600 15px/1 var(--font);text-decoration:none;transition:background .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
+.button:active{transform:translateY(1px)}
+.button-primary{background:var(--brand);color:var(--text-on-primary)}
+.button-primary:hover{background:var(--brand-hover)}
+.button-secondary{background:var(--surface-canvas);color:var(--text-primary);border-color:var(--line-strong)}
+.button-secondary:hover{border-color:var(--brand-2);background:var(--surface-raised)}
+.button:focus-visible,.prod-back:focus-visible,.prod-section a:focus-visible{outline:2px solid var(--focus-ring);outline-offset:3px}
+
+.prod-section{padding-block:clamp(48px,6vw,72px);border-top:1px solid var(--line-subtle)}
+.prod-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,5vw,64px)}
+.prod-section h2{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.03em;margin:0 0 14px}
+.prod-section p{color:var(--text-secondary);line-height:1.75;max-width:68ch;margin:0 0 14px}
+.prod-section a:not(.button){color:var(--brand-2)}
+.prod-list{list-style:none;padding:0;margin:0}
+.prod-list li{padding:16px 0;border-bottom:1px solid var(--line-subtle);line-height:1.6;color:var(--text-secondary)}
+.prod-list li:first-child{padding-top:0}
+.prod-list li strong{display:block;margin-bottom:4px;color:var(--text-primary);font-weight:600}
+.prod-steps{counter-reset:step;padding:0;margin:0;list-style:none}
+.prod-steps li{counter-increment:step;position:relative;padding:14px 0 14px 46px;border-bottom:1px solid var(--line-subtle);line-height:1.6;color:var(--text-secondary)}
+.prod-steps li::before{content:counter(step);position:absolute;left:0;top:13px;width:30px;height:30px;border-radius:50%;background:var(--brand-soft);border:1px solid var(--line-strong);display:grid;place-items:center;font:500 13px/1 var(--mono);color:var(--brand)}
+code{font:.9em/1.4 var(--mono);background:var(--surface-sunken);border:1px solid var(--line-subtle);padding:1px 6px;border-radius:6px;color:var(--text-primary)}
+.prod-back{display:inline-flex;margin-top:10px;font-weight:600;color:var(--brand-2);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+
+.fan-notice{max-width:760px;margin-top:32px;padding:20px 24px;border:1px solid var(--line-strong);border-left:4px solid var(--brand-2);border-radius:var(--r-lg);background:var(--surface-raised)}
+.fan-notice strong{display:block;margin-bottom:6px;font-weight:600;color:var(--text-primary)}
+.fan-notice p{margin:0;font-size:15px;line-height:1.65;color:var(--text-secondary)}
+
+@media (max-width:760px){.prod-grid{grid-template-columns:minmax(0,1fr)}.prod-actions .button{flex:1 1 100%}}

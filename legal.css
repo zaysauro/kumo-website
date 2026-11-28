@@ -1,0 +1,24 @@
+/* Kumo — /termos e /privacidade. Base em kumo.css. Só leitura: o texto legal não muda aqui. */
+
+.lg{display:grid;grid-template-columns:minmax(0,220px) minmax(0,68ch);gap:clamp(32px,6vw,88px);justify-content:center;padding-block:clamp(48px,7vw,96px) var(--section)}
+.lg-toc{position:sticky;top:96px;align-self:start;display:grid;gap:4px;font-size:14px}
+.lg-toc h2{font:500 12px/1 var(--mono);color:var(--text-tertiary);letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+.lg-toc a{display:block;padding:6px 10px;border-radius:var(--r-sm);color:var(--text-secondary);text-decoration:none;line-height:1.35;transition:background .2s var(--ease),color .2s var(--ease)}
+.lg-toc a:hover{background:var(--surface-sunken);color:var(--text-primary)}
+.lg-toc a:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
+
+.legal-page{min-width:0}
+.legal-page .text-link{display:inline-flex;gap:6px;align-items:center;font-size:14px;font-weight:500;color:var(--brand-2);text-decoration:none;margin-bottom:28px}
+.legal-page .text-link:hover{text-decoration:underline;text-underline-offset:3px}
+.legal-page .section-index{font:500 12px/1 var(--mono);letter-spacing:.06em;color:var(--brand-2);margin:0 0 14px}
+.legal-page h1{font-size:clamp(34px,4.6vw,52px);letter-spacing:-.04em;line-height:1.04;margin-bottom:18px}
+.legal-page .legal-updated{display:inline-block;margin:0 0 32px;padding:8px 14px;border-radius:var(--r-pill);background:var(--surface-sunken);border:1px solid var(--line-subtle);color:var(--text-secondary);font:500 13px/1.4 var(--mono)}
+.legal-page h2{font-size:21px;letter-spacing:-.02em;line-height:1.25;margin:44px 0 12px;padding-top:24px;border-top:1px solid var(--line-subtle);scroll-margin-top:96px}
+.legal-page p{color:var(--text-secondary);font-size:17px;line-height:1.75;margin:0 0 14px}
+.legal-page > p:first-of-type{}
+
+@media (max-width:900px){
+  .lg{grid-template-columns:minmax(0,1fr)}
+  .lg-toc{position:static;order:0;padding:16px;border:1px solid var(--line-subtle);border-radius:var(--r-lg);background:var(--surface-raised)}
+}
+@media print{.hdr,.ftr,.lg-toc,.skip{display:none!important}.lg{display:block;padding:0}.legal-page p{color:#000}}
