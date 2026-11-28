@@ -6,6 +6,37 @@
 >
 > Produtos compartilham a *estrutura*, não os *valores*.
 
+## 0. Identidade institucional e cores dos produtos (definição de 28/11/2026)
+
+A marca Kumo é **corporativa, elegante e predominantemente azul**. O azul institucional assina o site, a Área do cliente, o selo "Um produto Kumo" e o login de cada produto. Cada produto mantém sua própria cor de trabalho.
+
+### Paleta institucional
+
+| Papel | Claro | Escuro | Uso |
+|---|---|---|---|
+| Azul profundo | `#0F2440` | `#0B1626` (fundo) | Texto principal, faixas escuras, rodapé |
+| Azul principal | `#1E3A5F` | `#8FB4E3` | Botão primário, marca, seleção |
+| Azul secundário | `#2B5C8A` | `#9DC7EC` | Links, ícones, gráficos institucionais |
+| Fundo claro | `#EEF3F8` | `#112139` | Faixas e superfícies secundárias |
+| Texto secundário | `#3D4A5C` | `#B5C3D1` | Descrições |
+| Branco | `#FFFFFF` | `#142640` (superfície) | Canvas e cards |
+
+Contrastes medidos: `#0F2440` sobre `#FFFFFF` 15,6:1 · `#3D4A5C` sobre `#FFFFFF` 9,0:1 · `#2B5C8A` sobre `#EEF3F8` 6,3:1 · branco sobre `#1E3A5F` 11,5:1.
+
+**Tipografia institucional:** Geist (títulos 500–600, tracking negativo; corpo 400) e Geist Mono (preços, domínios, metadados). As duas são abertas (Google Fonts).
+
+### Cores de trabalho dos produtos
+
+| Produto | Acento | Tinta/superfície | Personalidade |
+|---|---|---|---|
+| Kumo CRM | `#2563EB` cobalto | `#0F172A` / `#F8FAFC` | Denso, organizado, controle comercial |
+| Meu Caixa | `#16803C` verde | `#111714` / `#F5F7F6` | Numérico, preciso, financeiro |
+| MeuPedido | `#B5C99D` sálvia sobre `#173B2B` floresta | `#0C100D` carvão | Operacional, alto contraste, tempo real |
+| MeuSebo | `#2D4A3E` verde-garrafa | `#F6F1E7` papel | Editorial, calmo, catálogo |
+| Kumo Sites | azul institucional | — | Faz parte da marca Kumo |
+
+Regra: **a cor do produto nunca substitui a marca Kumo** no selo, no login e no rodapé, e **a marca Kumo nunca apaga a cor do produto** nas telas de trabalho.
+
 ## 1. Estrutura de tokens
 
 Todo produto define os tokens **semânticos** abaixo como CSS custom properties em `:root`, com variante escura quando houver tema escuro. Componentes **só usam tokens semânticos**, nunca valores hexadecimais diretos.

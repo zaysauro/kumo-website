@@ -82,8 +82,15 @@
     else if (menuOpen() && header) trap(header, e);
   });
 
+  /* Prévias animadas dos produtos: só rodam enquanto o card está visível. */
+  const shots = document.querySelectorAll(".prod");
+  if (!reduce && "IntersectionObserver" in window) {
+    const live = new IntersectionObserver(entries => entries.forEach(en => en.target.classList.toggle("is-live", en.isIntersecting)), {threshold: 0.35});
+    shots.forEach(el => live.observe(el));
+  }
+
   /* Revelação suave das seções abaixo da dobra. */
-  const items = document.querySelectorAll(".statement, .sec-head, .prod, .soon-row, .sites-in, .svc, .process, .about-in, .contact");
+  const items = document.querySelectorAll("[data-reveal]");
   if (!reduce && "IntersectionObserver" in window) {
     const io = new IntersectionObserver(entries => entries.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
